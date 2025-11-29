@@ -1,0 +1,6 @@
+const we = require("../module/greet")
+const {person1,person2,person3} = require("./peoples")
+we(person1)
+we(person2)
+we(person3)
+we("louis")
